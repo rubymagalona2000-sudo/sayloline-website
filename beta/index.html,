@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy · SayloLine</title>
-<meta name="description" content="How SayloLine collects, uses and protects your information.">
-<link rel="canonical" href="https://sayloline.com/privacy">
+<title>SayloLine beta for testers</title>
+<meta name="description" content="Download the SayloLine beta for Android (invited testers).">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0F766E">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/styles.css">
@@ -13,17 +13,29 @@
 <body>
 <header class="top"><a href="/" class="brand" aria-label="SayloLine home"><img src="/logo.svg" alt="SayloLine" width="153" height="44"></a></header>
 <main>
-<h1>Privacy policy</h1>
-<p class="lead">Last updated: 6 December 2026. This is the same policy shown inside the app.</p>
-<section><h2>In short</h2><p>SayloLine (sayloline.com) is a beta app for practicing Philippine languages with other people. We collect only what the app needs to work, we never sell your data, there are no ads, and you can delete your account and data at any time.</p></section>
-<section><h2>What we collect</h2><ul><li>Account: your email address and password (the password is stored scrambled by our sign-in provider; nobody can read it), and the time you confirmed you are 18 or older.</li><li>Profile: your display name, your area (a city or province you type, never a street address), a short bio, your languages and levels, and if you choose to add them: interests, how and when you like to practice.</li><li>Activity: connection requests, people you block, chat messages, replies, emoji reactions, corrections, voice messages, photos you send, words you save to My words, and reports you send. We also note when a message reached your partner’s app and when they opened the chat, to show ✓ sent, ✓✓ delivered and read.</li><li>Technical: our database provider keeps sign-in records (such as IP address and device type) for security.</li></ul><p>We do NOT collect your precise location, contacts, phone number or government ID, and we don’t track you across other apps or websites.</p></section>
-<section><h2>Who can see what</h2><ul><li>Other members can see your profile: name, area, bio, languages, interests and practice preferences. Never your email.</li><li>Only you and your chat partner can see your chat, including voice messages, photos, reactions and whether a message was delivered or read. Your chat partner sees your area and bio at the top of the chat.</li><li>Your chat partner can save the photos and voice messages you send them to their own phone. Copies saved that way are outside SayloLine, so deleting your account can’t remove them. Only send what you’re comfortable sharing.</li><li>Blocks and reports are private. The person you block or report is not told.</li><li>My words is private to you.</li><li>Language communities are shown as levels (“A few speakers”), never exact numbers, so small communities can’t be counted.</li><li>The SayloLine team can access data only to run the service, fix problems, or review reports.</li></ul></section>
-<section><h2>Where your data is kept</h2><p>Your data is stored with Supabase, our database and file-storage provider, on servers in Singapore. Voice messages and photos are kept in private storage and opened only through links that expire after an hour.</p></section>
-<section><h2>How long we keep it</h2><p>We keep your data while you have an account. When you delete your account (Settings → Delete my account), we delete your profile, languages, requests, My words, your voice messages and photos, and your conversations, including the messages in them for both people.</p><p>Reports you sent are kept without your name, so our review can finish. If someone reported a message of yours, a copy of that message is kept with the report for safety reviews.</p></section>
-<section><h2>Your rights</h2><p>Under the Philippine Data Privacy Act of 2012 you can ask to see, correct, download or delete your personal data, and object to how we use it. You can edit your profile and delete your account yourself in the app. For anything else, email <a href="mailto:hello@sayloline.com.">hello@sayloline.com.</a></p></section>
-<section><h2>Age</h2><p>SayloLine is for people aged 18 and over. If we learn an account belongs to someone younger, we remove it.</p></section>
-<section><h2>Changes</h2><p>We’ll tell you in the app before important changes. Last updated: 6 December 2026.</p></section>
-<section><h2>This website</h2><p>sayloline.com uses no cookies, no analytics and no advertising. Like any website, our hosting provider may keep short-lived technical logs (such as IP addresses) to keep the site running and secure.</p></section>
+<span class="badge">Invited testers only</span>
+<h1>Install the SayloLine beta</h1>
+<p class="lead">Thank you for helping us test! The beta is for Android phones and for people aged 18 and over.</p>
+<p><a class="button" aria-disabled="true">Download coming soon</a></p><p class="small">The first test build isn’t ready yet. You’ll get a message when it is.</p>
+<div class="card">
+<h2 style="margin-top:0">How to install</h2>
+<ol>
+<li>Open this page <strong>on your Android phone</strong> and tap <em>Download</em>.</li>
+<li>When the download finishes, tap the file (<em>SayloLine…apk</em>) to open it.</li>
+<li>If your phone asks, allow your browser to <strong>install unknown apps</strong> (Android only asks once), then tap <em>Install</em>.</li>
+<li>If Google Play Protect says the app is unknown, tap <em>More details → Install anyway</em>. It says that because SayloLine isn’t on the Play Store yet.</li>
+<li>Open SayloLine and create your account.</li>
+</ol>
+</div>
+<div class="card soft">
+<p><strong>Good to know</strong></p>
+<ul>
+<li>Only download SayloLine from this page. We will never send the app through chat or email attachments.</li>
+<li>Small fixes arrive inside the app automatically. For bigger updates we’ll ask you to download a new version here.</li>
+<li>Found a bug or something feels wrong? Email <a href="mailto:hello@sayloline.com">hello@sayloline.com</a>.</li>
+</ul>
+</div>
+<p class="small">By using SayloLine you agree to the <a href="/rules">community rules</a> and the <a href="/privacy">privacy policy</a>.</p>
 </main>
 <footer>
 <p><a href="/privacy">Privacy policy</a> · <a href="/rules">Community rules</a> · <a href="mailto:hello@sayloline.com">hello@sayloline.com</a></p>
