@@ -29,6 +29,19 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserv
 d.classList.add('js');
 const io=new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.setProperty('--d',Math.min(i,6)*80+'ms');e.target.classList.add('in');io.unobserve(e.target)})},{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('main>h2,main>p,main>.card,main>ol:not(.steps),.steps>li,.kinds>div,.grid>.card,.langs>.card,details').forEach(el=>{el.classList.add('reveal');io.observe(el)});
-})();</script>
+})();(()=>{let box;
+const close=()=>{if(box){box.remove();box=null}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a)return;e.preventDefault();close();
+const u=new URL(a.href),to=decodeURIComponent(u.pathname),su=u.searchParams.get('subject')||'',body=u.searchParams.get('body')||'';
+const gmail='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+(su?'&su='+encodeURIComponent(su):'')+(body?'&body='+encodeURIComponent(body):'');
+box=document.createElement('div');box.className='mailbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Email '+to);
+box.innerHTML='<div class="mailcard"><p class="mailto-title">Email us</p><p class="mailto-addr"></p><a class="button" target="_blank" rel="noopener">Open in Gmail</a><a class="ghost mail-app">Open my email app</a><button type="button" class="ghost mail-copy">Copy address</button><button type="button" class="mail-close" aria-label="Close">×</button></div>';
+box.querySelector('.mailto-addr').textContent=to;box.querySelector('.button').href=gmail;box.querySelector('.mail-app').href=a.href;
+box.addEventListener('click',ev=>{if(ev.target===box||ev.target.closest('.mail-close'))close();
+if(ev.target.closest('.mail-copy')){const b=ev.target.closest('.mail-copy');const done=()=>{b.textContent='Copied ✓'};
+if(navigator.clipboard)navigator.clipboard.writeText(to).then(done,()=>{b.textContent=to});else b.textContent=to}
+if(ev.target.closest('.mail-app'))setTimeout(close,300)});
+document.body.appendChild(box);box.querySelector('.button').focus()});})();</script>
 </body>
 </html>

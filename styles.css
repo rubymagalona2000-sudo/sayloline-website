@@ -44,6 +44,16 @@ details p{margin:10px 0 2px;color:var(--muted)}
 footer{max-width:860px;margin:0 auto;padding:24px;border-top:1px solid var(--border);color:var(--muted)}
 .small{font-size:14px}
 
+/* ---------- email menu ---------- */
+.mailbox{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.35);animation:fadein .2s}
+.mailcard{position:relative;width:min(360px,100%);background:var(--surface);border-radius:20px;padding:24px 22px 18px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:6px;text-align:center;animation:rise .3s cubic-bezier(.2,.7,.2,1)}
+.mailto-title{margin:0;font-weight:800;font-size:20px}
+.mailto-addr{margin:0 0 10px;color:var(--muted);word-break:break-all}
+.mailcard .ghost{font:inherit;font-weight:700;background:none;border:0;cursor:pointer;color:var(--primary);padding:12px 8px}
+.mail-close{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:none;font-size:24px;line-height:1;color:var(--muted);cursor:pointer}
+.mail-close:hover{background:var(--soft)}
+@keyframes fadein{from{opacity:0}}
+
 /* ---------- motion & hover effects ---------- */
 html{scroll-behavior:smooth}
 body::before{content:"";position:fixed;inset:-25vmax;z-index:-1;pointer-events:none;background:radial-gradient(38vmax 38vmax at 18% 12%,color-mix(in srgb,var(--primary) 16%,transparent),transparent 62%),radial-gradient(32vmax 32vmax at 82% 34%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%),radial-gradient(30vmax 30vmax at 40% 88%,color-mix(in srgb,var(--primary) 10%,transparent),transparent 62%);animation:drift 24s ease-in-out infinite alternate}
